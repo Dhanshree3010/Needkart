@@ -1,0 +1,59 @@
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: #f0fdf4; /* halka green background */
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.header {
+  margin-bottom: 40px;
+}
+
+.curve-text {
+  font-size: 20px;
+  font-weight: bold;
+  color: #16a34a;
+  margin: 10px 0;
+  transform: rotate(-3deg);
+}
+
+.logo {
+  font-size: 36px;
+  font-weight: bold;
+  color: #065f46;
+}
+
+.tagline {
+  font-size: 14px;
+  font-weight: 500;
+  color: #000;
+  margin-top: 5px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #a7f3d0;
+  width: 150px;
+  height: 100px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #064e3b;
+  box-shadow: 2px 4px 8px rgba(0,0,0,0.2);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  background: #6ee7b7;
+}

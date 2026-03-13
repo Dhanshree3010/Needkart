@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeedKart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ✅ Navbar -->
+  <nav>
+    <div class="logo">NeedKart</div>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Donate</a></li>
+      <li><a href="#">NGOs</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ✅ Header with Curve -->
+  <header>
+    <h1>CONNECTS NEEDS WITH DEEDS</h1>
+    <h2>NEEDKART</h2>
+    <p>A BRIDGE BETWEEN DONORS AND NGO</p>
+  </header>
+
+  <!-- ✅ Cards Section -->
+  <section class="cards">
+    <div class="card">Start Donating</div>
+    <div class="card">Requirements</div>
+    <div class="card">NGO Registration</div>
+    <div class="card">Donor Registration</div>
+  </section>
+
+  <!-- ✅ Footer -->
+  <footer>
+    <p>© 2025 NeedKart | Connecting Donors & NGOs</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+
+fetch("http://localhost:5000/products")
+  .then(res => res.json())
+  .then(data => console.log(data));
+
+</html>
